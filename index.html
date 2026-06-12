@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="E-Portfolio of Abhilash Sharma A, an Artificial Intelligence BTech student at REVA University. Explore projects, engineering skills, and AI developments.">
+  <meta name="author" content="Abhilash Sharma A">
+  <title>Abhilash Sharma A | AI Student & Engineering Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Neural Canvas Backdrop -->
+  <canvas id="particle-canvas"></canvas>
+  <div class="grid-overlay"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="logo" id="nav-logo">
+        <span>Abhilash Sharma</span>
+        <div class="logo-dot"></div>
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#about" id="link-about">About</a></li>
+          <li><a href="#skills" id="link-skills">Skills</a></li>
+          <li><a href="#projects" id="link-projects">Projects</a></li>
+          <li><a href="#terminal" id="link-terminal">AI Console</a></li>
+          <li><a href="#contact" id="link-contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-welcome">
+            <div class="pulse-circle"></div>
+            <span>System Online • Portfolio Loaded</span>
+          </div>
+          <h1 class="hero-title">Abhilash Sharma A</h1>
+          <div class="hero-subtitle">
+            <span id="typewriter"></span>
+          </div>
+          <p class="hero-description">
+            BTech student specializing in **Artificial Intelligence** at REVA University. I build intelligent solutions, explore complex data networks, and craft low-level systems logic.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" id="btn-hero-projects">
+              Explore Projects
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary" id="btn-hero-contact">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-sphere">
+            <div class="visual-core"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about reveal" id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-info">
+            <div class="glass-card about-card">
+              <h3 style="font-family: var(--font-heading); font-size: 1.6rem; margin-bottom: 16px;">AI Enthusiast & Engineering Student</h3>
+              <p style="color: var(--text-secondary); margin-bottom: 16px;">
+                I am currently pursuing a **Bachelor of Technology (BTech) in Artificial Intelligence** (2025 - 2029) at **REVA University** in Bengaluru, India. Driven by a deep interest in machine learning, neural architectures, and algorithms, I aim to merge high-level AI theories with practical engineering applications.
+              </p>
+              <p style="color: var(--text-secondary); margin-bottom: 24px;">
+                Whether working on deep learning models or writing low-level graphic controllers in C, my goal is to build robust, efficient, and visual software that makes a real-world impact.
+              </p>
+              <div class="about-stats">
+                <div class="stat-item">
+                  <div class="stat-val">2029</div>
+                  <div class="stat-lbl">Grad Year</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-val">4+</div>
+                  <div class="stat-lbl">Core Techs</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-val">100%</div>
+                  <div class="stat-lbl">Curious</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-education">
+            <h3 style="font-family: var(--font-heading); font-size: 1.6rem; margin-bottom: 24px; text-align: center;" class="gradient-text">Education Timeline</h3>
+            <div class="edu-timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-content">
+                  <div class="timeline-date">2025 - 2029 (Expected)</div>
+                  <h4 class="timeline-title">Bachelor of Technology (BTech)</h4>
+                  <div class="timeline-org">REVA University, Bengaluru, Karnataka, India</div>
+                  <p class="timeline-details">Specialization: Artificial Intelligence. Focussed on foundational mathematics, programming principles, machine learning models, and computer systems engineering.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills reveal" id="skills">
+      <div class="container">
+        <h2 class="section-title">Technical Expertise</h2>
+        <div class="skills-grid">
+          <!-- Skill Category 1 -->
+          <div class="glass-card skills-category">
+            <h3>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              Artificial Intelligence & Core
+            </h3>
+            <div class="skills-list">
+              <div class="skill-bar-wrapper">
+                <div class="skill-info">
+                  <span class="skill-name">Engineering Fundamentals</span>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-bar-outer">
+                  <div class="skill-bar-inner" data-percent="80%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-wrapper">
+                <div class="skill-info">
+                  <span class="skill-name">Technical English</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-bar-outer">
+                  <div class="skill-bar-inner" data-percent="90%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="skills-chips">
+              <span class="skill-chip">Machine Learning Concepts</span>
+              <span class="skill-chip">Neural Networks</span>
+              <span class="skill-chip">Problem Solving</span>
+            </div>
+          </div>
+
+          <!-- Skill Category 2 -->
+          <div class="glass-card skills-category">
+            <h3>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              Programming & Development
+            </h3>
+            <div class="skills-list">
+              <div class="skill-bar-wrapper">
+                <div class="skill-info">
+                  <span class="skill-name">C & C++ Programming</span>
+                  <span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-bar-outer">
+                  <div class="skill-bar-inner" data-percent="75%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-wrapper">
+                <div class="skill-info">
+                  <span class="skill-name">Python & Data Logic</span>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-bar-outer">
+                  <div class="skill-bar-inner" data-percent="85%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="skills-chips">
+              <span class="skill-chip">Data Structures</span>
+              <span class="skill-chip">Algorithms</span>
+              <span class="skill-chip">OOP</span>
+              <span class="skill-chip">Git & GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects reveal" id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects Showcase</h2>
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="glass-card project-card">
+            <div class="project-image-wrapper">
+              <div class="project-vector-pattern"></div>
+              <!-- Neural synapse drawing via direct inline SVG -->
+              <svg width="120" height="120" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" style="z-index: 1;">
+                <circle cx="20" cy="50" r="6" fill="#06b6d4" />
+                <circle cx="50" cy="25" r="6" fill="#8b5cf6" />
+                <circle cx="50" cy="50" r="6" fill="#8b5cf6" />
+                <circle cx="50" cy="75" r="6" fill="#8b5cf6" />
+                <circle cx="80" cy="50" r="6" fill="#06b6d4" />
+                <line x1="26" y1="48" x2="44" y2="28" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                <line x1="26" y1="50" x2="44" y2="50" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                <line x1="26" y1="52" x2="44" y2="72" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                <line x1="56" y1="28" x2="74" y2="48" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                <line x1="56" y1="50" x2="74" y2="50" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                <line x1="56" y1="72" x2="74" y2="52" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="project-info">
+              <span class="badge">AI & Visual</span>
+              <h3 class="project-card-title">SynapseNet Visualizer</h3>
+              <p class="project-description">
+                An interactive web-based interface that simulates and visualizes feed-forward neural networks. Users can add layers, customize neuron counts, and watch visual node connection weights update in real-time.
+              </p>
+              <div class="project-tags">
+                <span class="skill-chip">JavaScript</span>
+                <span class="skill-chip">HTML5 Canvas</span>
+                <span class="skill-chip">AI Modeling</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link" id="proj1-demo">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  Live Demo
+                </a>
+                <a href="#" class="project-link" id="proj1-repo">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="glass-card project-card">
+            <div class="project-image-wrapper">
+              <div class="project-vector-pattern" style="background-image: radial-gradient(var(--secondary) 1px, transparent 1px);"></div>
+              <!-- Console/C graphics drawing via direct inline SVG -->
+              <svg width="120" height="120" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" style="z-index: 1;">
+                <rect x="15" y="20" width="70" height="60" rx="4" stroke="#8b5cf6" stroke-width="2"/>
+                <line x1="15" y1="35" x2="85" y2="35" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                <circle cx="23" cy="275" r="2" fill="#ef4444"/>
+                <circle cx="29" cy="275" r="2" fill="#eab308"/>
+                <circle cx="35" cy="275" r="2" fill="#22c55e"/>
+                <path d="M25 45L35 50L25 55" stroke="#06b6d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <line x1="40" y1="55" x2="60" y2="55" stroke="#06b6d4" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="project-info">
+              <span class="badge badge-violet">Systems & Graphics</span>
+              <h3 class="project-card-title">C Graphics Engine</h3>
+              <p class="project-description">
+                A custom visual terminal program using C. Features abstract shape rendering, matrix modifications, and keyboard-driven telemetry displays. (Inspired by current low-level coursework).
+              </p>
+              <div class="project-tags">
+                <span class="skill-chip">C Language</span>
+                <span class="skill-chip">Embedded Logic</span>
+                <span class="skill-chip">Graphics.h</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link" id="proj2-repo">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive AI Terminal Section -->
+    <section class="terminal-section reveal" id="terminal">
+      <div class="container">
+        <h2 class="section-title">Ask Abhilash AI Console</h2>
+        <p style="text-align: center; color: var(--text-secondary); max-width: 600px; margin: -24px auto 40px;" class="t-line">
+          Run CLI queries or choose shortcut questions below to interact with Abhilash's virtual AI representative.
+        </p>
+        <div class="terminal-wrapper">
+          <div class="terminal-header">
+            <div class="terminal-buttons">
+              <span class="t-btn t-btn-close"></span>
+              <span class="t-btn t-btn-min"></span>
+              <span class="t-btn t-btn-max"></span>
+            </div>
+            <div class="terminal-title-text">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+              abhilash-ai-core: v1.0.2
+            </div>
+          </div>
+          <div class="terminal-body" id="terminal-screen" role="log" aria-live="polite">
+            <div class="t-line t-system">Initializing Virtual Assistant Core...</div>
+            <div class="t-line t-success">Connection established. Type 'help' to view available commands.</div>
+            <div class="t-line t-response">Abhilash AI is ready. What would you like to know about my BTech journey or projects?</div>
+            
+            <!-- Dynamic interactions insert here -->
+            
+            <div class="t-prompt-container">
+              <span class="t-prompt-symbol">AIFI&gt;</span>
+              <input type="text" class="t-input" id="terminal-input" placeholder="Type a command..." aria-label="Terminal command input">
+            </div>
+          </div>
+          <div class="terminal-quick-queries">
+            <button class="t-quick-btn" data-cmd="about" id="btn-q-about">Who is Abhilash?</button>
+            <button class="t-quick-btn" data-cmd="skills" id="btn-q-skills">List Top Skills</button>
+            <button class="t-quick-btn" data-cmd="education" id="btn-q-edu">Education Details</button>
+            <button class="t-quick-btn" data-cmd="projects" id="btn-q-proj">Show Projects</button>
+            <button class="t-quick-btn" data-cmd="clear" id="btn-q-clear">Clear Console</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact reveal" id="contact">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3 style="font-family: var(--font-heading); font-size: 1.8rem;" class="gradient-text">Let's Connect</h3>
+            <p style="color: var(--text-secondary);">
+              Whether you are looking to collaborate on an AI project, talk systems programming, or just say hello, feel free to drop a message or reach out on my socials!
+            </p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon-box">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div class="contact-text">
+                  <h4>Email</h4>
+                  <a href="mailto:abhilashsharma515@gmail.com" id="mail-link">abhilashsharma515@gmail.com</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon-box">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div class="contact-text">
+                  <h4>Location</h4>
+                  <p>Bengaluru, Karnataka, India</p>
+                </div>
+              </div>
+            </div>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/abhilash-sharma-a-936598384" target="_blank" rel="noopener noreferrer" class="social-icon-btn" id="linkedin-btn" aria-label="LinkedIn Profile">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="glass-card contact-form">
+            <form id="contact-me-form" action="#" method="POST">
+              <div class="form-group">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="Your Name" required>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="yourname@domain.com" required>
+              </div>
+              <div class="form-group">
+                <label for="message" class="form-label">Your Message</label>
+                <textarea id="message" name="message" class="form-input" placeholder="Hi Abhilash..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;" id="form-submit-btn">Send Message</button>
+              <div class="form-status" id="form-status-msg" aria-live="assertive"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-text">
+        &copy; 2026 Abhilash Sharma A. All rights reserved.
+      </div>
+      <div class="footer-credit">
+        Designed & Built by <a href="#hero">Abhilash</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
